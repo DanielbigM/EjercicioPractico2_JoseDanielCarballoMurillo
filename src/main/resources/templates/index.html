@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Inicio - MediCare</title></head>
+<body>
+<div th:replace="~{layout/layout :: body}">
+    <div th:fragment="content">
+        <div class="p-5 mb-4 bg-white rounded-3 shadow-sm border">
+            <div class="container-fluid py-3">
+                <h1 class="display-5 fw-bold text-primary">Bienvenido a MediCare</h1>
+                <p class="col-md-8 fs-4 text-muted">
+                    Plataforma para la gestión de usuarios, roles, citas médicas y consultas en tiempo real.
+                </p>
+                <hr class="my-4">
+                <p>Seleccione una opción del menú superior para comenzar a navegar según su rol asignado.</p>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
